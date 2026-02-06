@@ -1,0 +1,351 @@
+/* ================================================
+   AIP University – Dashboard Report
+   Fixed-width layout for pixel-perfect PDF export
+   ================================================ */
+
+/* ── Page wrapper ── */
+.page {
+  background: #f4f6f8;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 24px 0;
+  font-family: "Sarabun", "Noto Sans Thai", "Segoe UI", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ── Fixed-width sheet — the single source of truth ── */
+.sheet {
+  width: 1080px;
+  min-width: 1080px;
+  max-width: 1080px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.07);
+  padding: 36px 30px 28px;
+  color: #222;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.headerLogo {
+  font-size: 3.2rem;
+  line-height: 1;
+}
+
+.headerText {
+  flex: 1;
+}
+
+.headerText h1 {
+  margin: 0;
+  font-size: 1.55rem;
+  color: #006633;
+  font-weight: 700;
+}
+
+.headerText h2 {
+  margin: 0;
+  font-size: 1rem;
+  color: #006633;
+  font-weight: 400;
+}
+
+.headerText p {
+  margin: 4px 0 0;
+  font-size: 0.88rem;
+  color: #666;
+}
+
+.exportBtn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #006633;
+  color: #fff;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.exportBtn:hover {
+  background: #005528;
+}
+
+.divider {
+  border: none;
+  border-top: 2px solid #006633;
+  margin: 18px 0 22px;
+}
+
+/* ── KPI row ── */
+.kpiRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.kpi {
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-left: 4px solid transparent;
+}
+
+.kpiGreen  { background: #f0faf4; border-left-color: #006633; }
+.kpiBlue   { background: #f0f5ff; border-left-color: #1677ff; }
+.kpiPurple { background: #f9f0ff; border-left-color: #722ed1; }
+.kpiGold   { background: #fffbe6; border-left-color: #d4a017; }
+
+.kpiLabel {
+  font-size: 0.78rem;
+  color: #888;
+}
+
+.kpiVal {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  line-height: 1.25;
+}
+
+.kpiUp {
+  font-size: 0.76rem;
+  color: #389e0d;
+  font-weight: 600;
+}
+
+/* ── Two-column rows (fixed widths, no flex-grow) ── */
+.row2col {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 18px;
+}
+
+.row2col > .card:first-child {
+  width: 560px;
+  min-width: 560px;
+  box-sizing: border-box;
+}
+
+.row2col > .card:last-child {
+  width: 440px;
+  min-width: 440px;
+  box-sizing: border-box;
+}
+
+/* ── Card ── */
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 10px;
+  padding: 18px 20px;
+  overflow: hidden;
+}
+
+.cardTitle {
+  margin: 0 0 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #006633;
+}
+
+.mt20 {
+  margin-top: 20px;
+}
+
+/* ── Table ── */
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.82rem;
+}
+
+.tbl th {
+  background: #f6f8f6;
+  padding: 7px 8px;
+  text-align: left;
+  font-weight: 600;
+  color: #555;
+  border-bottom: 2px solid #e0e0e0;
+  white-space: nowrap;
+}
+
+.tbl td {
+  padding: 6px 8px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #333;
+  vertical-align: middle;
+}
+
+.tbl tbody tr:nth-child(even) {
+  background: #fafcfa;
+}
+
+.center { text-align: center; }
+.right  { text-align: right; font-variant-numeric: tabular-nums; }
+
+.mono {
+  font-family: "Geist Mono", "Consolas", monospace;
+  font-size: 0.78rem;
+  color: #006633;
+}
+
+/* medals */
+.medal {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.medal[data-rank="1"] { background: linear-gradient(135deg, #ffd700, #e6b800); }
+.medal[data-rank="2"] { background: linear-gradient(135deg, #bbb, #999); }
+.medal[data-rank="3"] { background: linear-gradient(135deg, #cd7f32, #a8611a); }
+
+.tag {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 10px;
+  background: #e8f5ee;
+  color: #006633;
+  font-size: 0.74rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+/* status badge */
+.badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.74rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.badge[data-st="ok"]   { background: #e8f5ee; color: #006633; }
+.badge[data-st="wait"] { background: #fff7e6; color: #d48806; }
+.badge[data-st="proc"] { background: #e6f4ff; color: #1677ff; }
+
+/* ── Status bars ── */
+.statusList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.statusItem {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.statusHead {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.statusPct {
+  font-weight: 700;
+}
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.dot[data-color="0"], .barFill[data-color="0"] { background: #006633; }
+.dot[data-color="1"], .barFill[data-color="1"] { background: #1677ff; }
+.dot[data-color="2"], .barFill[data-color="2"] { background: #faad14; }
+.dot[data-color="3"], .barFill[data-color="3"] { background: #722ed1; }
+
+.bar {
+  width: 100%;
+  height: 7px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.barFill {
+  height: 100%;
+  border-radius: 4px;
+  width: 0;                 /* will be set by JS via data-bar-w */
+  transition: width 0.6s ease;
+}
+
+.statusMeta {
+  font-size: 0.74rem;
+  color: #999;
+}
+
+/* ── Footer ── */
+.footer {
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #e0e0e0;
+  text-align: center;
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.footer p {
+  margin: 0;
+}
+
+/* ═══════════════════════════════
+   Print / PDF — pixel-perfect
+   ═══════════════════════════════ */
+@media print {
+  .page {
+    padding: 0;
+    background: #fff;
+  }
+
+  .sheet {
+    box-shadow: none;
+    border-radius: 0;
+    padding: 20px 28px;
+  }
+
+  .exportBtn {
+    display: none !important;
+  }
+
+  .card {
+    box-shadow: none;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .kpi {
+    break-inside: avoid;
+  }
+
+  .row2col {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

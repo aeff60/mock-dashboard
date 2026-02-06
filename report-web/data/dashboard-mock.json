@@ -1,0 +1,79 @@
+{
+  "university": {
+    "nameTh": "มหาวิทยาลัยเอไอพี",
+    "nameEn": "AIP University",
+    "semester": "ภาคการศึกษาที่ 2/2568",
+    "academicYear": "2568"
+  },
+  "summary": {
+    "totalStudents": 12450,
+    "totalFaculty": 820,
+    "totalCourses": 1245,
+    "avgGPA": 3.18,
+    "studentGrowth": 5.2,
+    "facultyGrowth": 2.1,
+    "courseGrowth": 3.8,
+    "gpaChange": 0.12
+  },
+  "enrollmentByYear": [
+    { "year": "ชั้นปีที่ 1", "students": 3200, "male": 1680, "female": 1520 },
+    { "year": "ชั้นปีที่ 2", "students": 3050, "male": 1590, "female": 1460 },
+    { "year": "ชั้นปีที่ 3", "students": 2900, "male": 1500, "female": 1400 },
+    { "year": "ชั้นปีที่ 4", "students": 2650, "male": 1380, "female": 1270 },
+    { "year": "บัณฑิตศึกษา", "students": 650, "male": 320, "female": 330 }
+  ],
+  "facultyBreakdown": [
+    { "name": "วิศวกรรมศาสตร์", "value": 3200, "percentage": 25.7 },
+    { "name": "วิทยาศาสตร์", "value": 2100, "percentage": 16.9 },
+    { "name": "บริหารธุรกิจ", "value": 2800, "percentage": 22.5 },
+    { "name": "มนุษยศาสตร์", "value": 1500, "percentage": 12.0 },
+    { "name": "เกษตรศาสตร์", "value": 1200, "percentage": 9.6 },
+    { "name": "อื่นๆ", "value": 1650, "percentage": 13.3 }
+  ],
+  "monthlyRegistration": [
+    { "month": "ม.ค.", "registered": 245, "dropped": 12 },
+    { "month": "ก.พ.", "registered": 180, "dropped": 8 },
+    { "month": "มี.ค.", "registered": 120, "dropped": 15 },
+    { "month": "เม.ย.", "registered": 85, "dropped": 5 },
+    { "month": "พ.ค.", "registered": 320, "dropped": 10 },
+    { "month": "มิ.ย.", "registered": 2800, "dropped": 45 },
+    { "month": "ก.ค.", "registered": 450, "dropped": 22 },
+    { "month": "ส.ค.", "registered": 180, "dropped": 18 },
+    { "month": "ก.ย.", "registered": 95, "dropped": 8 },
+    { "month": "ต.ค.", "registered": 150, "dropped": 12 },
+    { "month": "พ.ย.", "registered": 2500, "dropped": 38 },
+    { "month": "ธ.ค.", "registered": 380, "dropped": 20 }
+  ],
+  "gpaDistribution": [
+    { "range": "0.00–1.49", "count": 320 },
+    { "range": "1.50–1.99", "count": 580 },
+    { "range": "2.00–2.49", "count": 2100 },
+    { "range": "2.50–2.99", "count": 3400 },
+    { "range": "3.00–3.49", "count": 3650 },
+    { "range": "3.50–4.00", "count": 2400 }
+  ],
+  "topCourses": [
+    { "rank": 1, "code": "01418111", "name": "Introduction to Computer Science", "faculty": "วิศวกรรมศาสตร์", "enrolled": 680, "avgGrade": 3.42 },
+    { "rank": 2, "code": "01999111", "name": "Knowledge of the Land", "faculty": "มนุษยศาสตร์", "enrolled": 620, "avgGrade": 3.55 },
+    { "rank": 3, "code": "01355111", "name": "English for Communication", "faculty": "มนุษยศาสตร์", "enrolled": 590, "avgGrade": 3.21 },
+    { "rank": 4, "code": "01175111", "name": "Badminton", "faculty": "วิทยาศาสตร์", "enrolled": 560, "avgGrade": 3.78 },
+    { "rank": 5, "code": "01418112", "name": "Fundamental Programming Concepts", "faculty": "วิศวกรรมศาสตร์", "enrolled": 520, "avgGrade": 3.15 },
+    { "rank": 6, "code": "01101101", "name": "Economics I", "faculty": "บริหารธุรกิจ", "enrolled": 510, "avgGrade": 2.98 },
+    { "rank": 7, "code": "01403111", "name": "General Chemistry", "faculty": "วิทยาศาสตร์", "enrolled": 485, "avgGrade": 2.85 },
+    { "rank": 8, "code": "01417111", "name": "Calculus I", "faculty": "วิทยาศาสตร์", "enrolled": 470, "avgGrade": 2.62 }
+  ],
+  "recentActivities": [
+    { "id": "ACT-2568-1021", "student": "นายสมชาย ใจดี", "activity": "ลงทะเบียนเรียน", "detail": "6 วิชา / 18 หน่วยกิต", "status": "สำเร็จ", "date": "2026-02-06" },
+    { "id": "ACT-2568-1020", "student": "น.ส.สมหญิง รักเรียน", "activity": "ยื่นคำร้องเพิ่มวิชา", "detail": "01418232 Algorithm Design", "status": "รออนุมัติ", "date": "2026-02-06" },
+    { "id": "ACT-2568-1019", "student": "นายวิชัย สุขใจ", "activity": "ขอใบรับรอง", "detail": "ใบรับรองการเป็นนักศึกษา", "status": "สำเร็จ", "date": "2026-02-05" },
+    { "id": "ACT-2568-1018", "student": "น.ส.นภา สวยงาม", "activity": "ลงทะเบียนเรียน", "detail": "7 วิชา / 21 หน่วยกิต", "status": "สำเร็จ", "date": "2026-02-05" },
+    { "id": "ACT-2568-1017", "student": "นายประเสริฐ มั่นคง", "activity": "ยื่นถอนวิชา", "detail": "01403111 General Chemistry", "status": "รออนุมัติ", "date": "2026-02-05" },
+    { "id": "ACT-2568-1016", "student": "น.ส.กมลชนก ดีใจ", "activity": "ขอ Transcript", "detail": "ฉบับภาษาอังกฤษ", "status": "กำลังดำเนินการ", "date": "2026-02-04" }
+  ],
+  "studentStatusBreakdown": [
+    { "status": "กำลังศึกษา", "count": 10850, "percentage": 87.1 },
+    { "status": "รักษาสถานภาพ", "count": 620, "percentage": 5.0 },
+    { "status": "ลาพัก", "count": 480, "percentage": 3.9 },
+    { "status": "รอรับปริญญา", "count": 500, "percentage": 4.0 }
+  ]
+}
